@@ -1,0 +1,9 @@
+site_name: Industrial Safety Boot Material & QC Specification Manual
+site_description: Technical B2B PPE footwear sourcing manual covering PVC, EVA, and vulcanized rubber boot material selection, industry applications, supplier verification, and pre-shipment QC from Reliable Safety Products.
+site_url: https://reliable-safety-boots-spec-guide.readthedocs.io/
+theme:
+  name: readthedocs
+nav:
+  - Material Selection (PVC / EVA / Rubber): index.md
+  - Industry Application Specs: industry-applications.md
+  - Supplier Verification, QC & Loading: supplier-qc-loading.md
